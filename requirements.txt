@@ -1,0 +1,11 @@
+streamlit>=1.37.0
+pandas
+numpy
+yfinance
+plotly
+openpyxl
+smartapi-python
+pyotp
+logzero
+websocket-client
+pycryptodome
